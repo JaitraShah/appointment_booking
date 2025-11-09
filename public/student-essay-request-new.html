@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>New Essay Request</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section narrow">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">Request Essay Feedback</h1>
+            <p class="page-subtitle">Choose an alumni reviewer and share what you need help with.</p>
+          </div>
+          <a class="btn secondary" href="/student/essay-requests"><i class="bi bi-list-task"></i> View requests</a>
+        </header>
+        <div id="essay-request-feedback" class="banner info" style="display:none;"></div>
+        <form id="essay-request-form" class="section">
+        <div class="field">
+          <label class="label" for="alumni_id"><i class="bi bi-mortarboard"></i> Alumni reviewer</label>
+          <select class="input" id="alumni_id" name="alumni_id" required>
+            <option value="">Loading alumni...</option>
+          </select>
+            <p class="note" id="alumni-helper">Select an alumni who matches your goals.</p>
+            <p class="form-error" data-error-for="alumni_id"></p>
+        </div>
+        <div class="field">
+          <label class="label" for="title"><i class="bi bi-type"></i> Essay title</label>
+          <input class="input" id="title" name="title" type="text" maxlength="200" placeholder="e.g. Statement of Purpose draft" required>
+            <p class="form-error" data-error-for="title"></p>
+        </div>
+        <div class="field">
+          <label class="label" for="description"><i class="bi bi-align-left"></i> What would you like reviewed?</label>
+          <textarea class="input" id="description" name="description" rows="5" placeholder="Share context, deadlines, or specific areas you want feedback on."></textarea>
+            <p class="form-error" data-error-for="description"></p>
+        </div>
+        <div class="field">
+          <label class="label" for="student_note"><i class="bi bi-stickies"></i> Optional note for alumni</label>
+          <textarea class="input" id="student_note" name="student_note" rows="3" placeholder="Add any quick updates or links (optional)."></textarea>
+            <p class="form-error" data-error-for="student_note"></p>
+        </div>
+          <div class="util-row end mt-12">
+            <a class="btn secondary" href="/student/essay-requests"><i class="bi bi-arrow-left"></i> Cancel</a>
+            <button class="btn primary" type="submit"><i class="bi bi-send"></i> Submit request</button>
+          </div>
+        </form>
+        <div class="note mt-16">We’ll notify the selected alumni. You can track status from your requests list.</div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/essay-requests.js"></script>
+</body>
+</html>
+

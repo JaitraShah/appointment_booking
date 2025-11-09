@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Register - University Mentorship</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+  <main class="screen auth-screen">
+    <div class="container" style="max-width: 880px;">
+      <div id="msg" class="banner info" style="display:none;"></div>
+      <div class="grid cols-2">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <span class="tagline">Join the community</span>
+              <h2 class="title" style="margin:8px 0 6px;">Create your mentorship profile</h2>
+              <p class="muted">Whether you are seeking guidance or offering expertise, set up your account in under two minutes.</p>
+            </div>
+            <a class="btn secondary" href="/index.html"><i class="bi bi-arrow-left"></i> Back</a>
+          </div>
+          <div class="pill-list">
+            <span class="pill"><i class="bi bi-mortarboard"></i> Students</span>
+            <span class="pill"><i class="bi bi-briefcase"></i> Alumni</span>
+            <span class="pill"><i class="bi bi-compass"></i> Advisors</span>
+          </div>
+          <div class="divider"></div>
+          <div class="feed">
+            <div class="feed-item"><div class="feed-icon"><i class="bi bi-calendar-check"></i></div><div><strong>One-stop scheduling</strong><p class="muted">Manage your sessions and essay reviews from a single dashboard.</p></div></div>
+            <div class="feed-item"><div class="feed-icon"><i class="bi bi-shield-check"></i></div><div><strong>Safe & secure</strong><p class="muted">We keep your information private and never share passwords.</p></div></div>
+          </div>
+        </section>
+        <section class="card auth-card">
+          <h2>Sign up</h2>
+          <p class="muted" style="margin-bottom:16px;">Tell us who you are so we can tailor the experience to you.</p>
+          <form id="regForm">
+            <div class="grid cols-2">
+              <div class="field"><label class="label"><i class="bi bi-person"></i> Full name</label><input class="input" type="text" name="name" placeholder="Your full name" required></div>
+              <div class="field"><label class="label"><i class="bi bi-envelope"></i> Email</label><input class="input" type="email" name="email" placeholder="you@university.edu" required></div>
+            </div>
+            <div class="grid cols-2">
+              <div class="field"><label class="label"><i class="bi bi-lock"></i> Password (min 6)</label><input class="input" type="password" name="password" minlength="6" placeholder="Create a password" required></div>
+              <div class="field"><label class="label"><i class="bi bi-person-badge"></i> Role</label>
+                <select class="input" id="role" name="role" required>
+                  <option value="Student">Student</option>
+                  <option value="Alumni">Alumni</option>
+                  <option value="Advisor">Advisor</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="student-fields" style="display:none;">
+              <div class="section-header"><span class="section-title">Student details</span><span class="section-subtitle">Help mentors understand your background</span></div>
+              <div class="grid cols-2">
+                <div class="field"><label class="label">Major</label><input class="input" type="text" name="major" placeholder="e.g. Computer Science"></div>
+                <div class="field"><label class="label">Year</label>
+                  <select class="input" name="year">
+                    <option>Freshman</option><option>Sophomore</option><option>Junior</option><option>Senior</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="alumni-fields" style="display:none;">
+              <div class="section-header"><span class="section-title">Alumni details</span><span class="section-subtitle">Share your industry expertise</span></div>
+              <div class="grid cols-2">
+                <div class="field"><label class="label">Graduation year</label><input class="input" type="number" name="graduation_year" min="1950" max="2100" placeholder="e.g. 2020"></div>
+                <div class="field"><label class="label">Expertise</label><input class="input" type="text" name="expertise" placeholder="Resume review, Product management"></div>
+              </div>
+            </div>
+
+            <div id="advisor-fields" style="display:none;">
+              <div class="section-header"><span class="section-title">Advisor details</span><span class="section-subtitle">Tell students how you can help</span></div>
+              <div class="grid cols-2">
+                <div class="field"><label class="label">Specialization</label><input class="input" type="text" name="specialization" placeholder="e.g. Software Engineering"></div>
+                <div class="field"><label class="label">Years of experience</label><input class="input" type="number" name="years_experience" min="0" max="60" placeholder="e.g. 8"></div>
+              </div>
+            </div>
+
+            <button class="btn primary" type="submit" style="width:100%; margin-top:8px;"><i class="bi bi-person-plus"></i> Create account</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+
+

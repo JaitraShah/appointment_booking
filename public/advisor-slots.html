@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Manage Advisor Slots</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">My Availability</h1>
+            <p class="page-subtitle">Slots are auto-generated daily (10:00–11:00 and 15:00–16:00). Use the Setup button if you ever need to re-initialize demo data.</p>
+          </div>
+          <div class="actions" style="display:flex; gap:10px;">
+            <a class="btn secondary" href="/advisor/upcoming"><i class="bi bi-calendar-check"></i> Upcoming sessions</a>
+            <a class="btn secondary" href="/setup"><i class="bi bi-rocket"></i> Setup</a>
+          </div>
+        </header>
+        <div class="muted" style="margin-bottom:16px;">Availability below updates automatically. Booked slots show in blue.</div>
+        <div id="advisor-slot-feedback" class="banner info" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Start</th>
+                <th>End</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="advisor-slot-results">
+              <tr><td colspan="4" class="muted">Loading slots...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/advisor-flows.js"></script>
+</body>
+</html>

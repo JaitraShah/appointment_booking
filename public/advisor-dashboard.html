@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Advisor Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="brand"><i class="bi bi-mortarboard"></i> University Mentorship</div>
+      <div class="page-title muted">Advisor Dashboard</div>
+      <div class="row" style="display:flex; gap:12px; align-items:center;">
+        <div class="dropdown">
+          <button class="btn secondary" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+          <div class="dropdown-menu">
+            <div class="dropdown-item">Students are booking your slots</div>
+            <div class="dropdown-item">Keep your schedule updated</div>
+            <div class="dropdown-item">Thank you for mentoring</div>
+          </div>
+        </div>
+        <a class="btn secondary" href="/profile.html">Profile</a>
+        <button id="logoutBtn" class="btn ghost">Logout</button>
+      </div>
+    </div>
+  </header>
+  <main class="screen">
+    <div class="container">
+      <div id="msg" class="banner info" style="display:none;"></div>
+
+      <section class="grid cols-2 hero-section" style="margin-bottom:32px; align-items:center;">
+        <div class="hero">
+          <div class="hero-glow card">
+            <span class="tagline">Advisor toolkit</span>
+            <h2 class="title" style="margin-top:6px;">Guide students with structured time</h2>
+            <p class="muted">Review booked sessions and prepare notes ahead of time. Availability is managed automatically.</p>
+            <div class="pill-list" style="margin-top:16px;">
+              <span class="pill"><i class="bi bi-stopwatch"></i> Fixed slots</span>
+              <span class="pill"><i class="bi bi-people"></i> Student insights</span>
+              <span class="pill"><i class="bi bi-clipboard-check"></i> Completion tracking</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-art hero-art-advisor"></div>
+        </div>
+      </section>
+
+      <section class="grid cols-2" style="align-items:start; gap:28px;">
+        <div class="section">
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">Upcoming sessions</h3>
+                <p class="section-subtitle">View who you’re meeting next and take quick actions.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/advisor/upcoming"><i class="bi bi-clock-history"></i> View full list</a>
+              </div>
+            </div>
+            <div id="upcoming" class="list"></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">Availability management</h3>
+                <p class="section-subtitle">Slots are created automatically for the next 7 days. Need a refresh? Use the setup page.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/setup"><i class="bi bi-lightning-charge"></i> Open setup</a>
+              </div>
+            </div>
+            <div class="muted">No manual slot creation is required. Students can book from the pre-generated schedule, and cancellations reopen slots automatically.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+
+

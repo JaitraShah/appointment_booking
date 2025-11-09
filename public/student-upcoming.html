@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Upcoming Sessions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">My Upcoming Sessions</h1>
+            <p class="page-subtitle">These bookings are confirmed and scheduled.</p>
+          </div>
+          <a class="btn secondary" href="/student/slots"><i class="bi bi-search"></i> Browse slots</a>
+        </header>
+        <div id="upcoming-feedback" class="banner info" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+          <thead>
+            <tr>
+              <th>Advisor</th>
+              <th>Starts</th>
+              <th>Ends</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="upcoming-results">
+            <tr><td colspan="5" class="muted">No upcoming sessions yet. Book a slot to see it here.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/student-flows.js"></script>
+</body>
+</html>

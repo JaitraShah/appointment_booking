@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>University Mentorship</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="home-lock">
+  <main class="screen auth-screen">
+    <div class="container" style="height:100%; display:flex; align-items:center;">
+      <div class="home-viewport">
+        <section class="auth-panel">
+          <div class="auth-copy">
+            <span class="hero-tagline">University Mentorship</span>
+            <h2>Welcome back</h2>
+            <p class="muted">Sign in to manage sessions, essay reviews, and alumni connections from one clean workspace.</p>
+          </div>
+          <div id="msg" class="banner info" style="display:none;"></div>
+          <form id="loginForm" class="stacked">
+            <div class="field">
+              <label class="label" for="login-email"><i class="bi bi-envelope"></i> Email</label>
+              <input class="input" id="login-email" type="email" name="email" placeholder="you@university.edu" required>
+            </div>
+            <div class="field">
+              <label class="label" for="login-password"><i class="bi bi-lock"></i> Password</label>
+              <input class="input" id="login-password" type="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <button class="btn primary" type="submit"><i class="bi bi-box-arrow-in-right"></i> Log in</button>
+            <p class="note muted-small">New here? <a class="link-inline" href="/register.html">Create an account</a></p>
+          </form>
+        </section>
+        <section class="welcome-panel">
+          <div class="welcome-hero">
+            <div>
+              <span class="hero-tagline">Why mentors choose us</span>
+              <h1 class="hero-title">A calmer way to run student support</h1>
+              <p class="hero-subtitle">Plan availability, accept essay requests, and view outcomes without switching tabs. Designed to feel modern, quick, and distraction-free.</p>
+            </div>
+            <div class="hero-grid">
+              <div class="hero-card">
+                <i class="bi bi-calendar-event"></i>
+                <h3>Instant scheduling</h3>
+                <p>Curate advisor availability and let students book in a couple of clicks.</p>
+              </div>
+              <div class="hero-card">
+                <i class="bi bi-journal-text"></i>
+                <h3>Essay feedback lanes</h3>
+                <p>Students submit drafts, alumni respond with notes, and everyone stays aligned.</p>
+              </div>
+              <div class="hero-card">
+                <i class="bi bi-graph-up-arrow"></i>
+                <h3>Progress visibility</h3>
+                <p>Track completions and celebrate milestones with clean, at-a-glance metrics.</p>
+              </div>
+              <div class="hero-card">
+                <i class="bi bi-shield-check"></i>
+                <h3>Privacy-first</h3>
+                <p>Role-based access keeps sensitive information exactly where it should be.</p>
+              </div>
+            </div>
+          </div>
+          <div class="welcome-footer">
+            <div class="stat">
+              <strong>120+</strong>
+              <span>sessions completed last term</span>
+            </div>
+            <div class="stat">
+              <strong>50</strong>
+              <span>advisors offering weekly time</span>
+            </div>
+            <div class="stat">
+              <strong>95%</strong>
+              <span>satisfaction across mentorship pairs</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+
+

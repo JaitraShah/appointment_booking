@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="brand"><i class="bi bi-mortarboard"></i> University Mentorship</div>
+      <div class="page-title muted">Student Dashboard</div>
+      <div class="row" style="display:flex; gap:12px; align-items:center;">
+        <div class="dropdown">
+          <button class="btn secondary" aria-label="Notifications"><i class="bi bi-bell"></i></button>
+          <div class="dropdown-menu">
+            <div class="dropdown-item">New session slots available</div>
+            <div class="dropdown-item">Essay review accepted</div>
+            <div class="dropdown-item">Update your profile</div>
+          </div>
+        </div>
+        <a class="btn secondary" href="/profile.html">Profile</a>
+        <button id="logoutBtn" class="btn ghost">Logout</button>
+      </div>
+    </div>
+  </header>
+  <main class="screen">
+    <div class="container">
+      <div id="msg" class="banner info" style="display:none;"></div>
+
+      <section class="grid cols-2 hero-section" style="margin-bottom:32px; align-items:center;">
+        <div class="hero">
+          <div class="hero-glow card">
+            <span class="tagline">Student workspace</span>
+            <h2 class="title" style="margin-top:6px;">Plan your mentorship week</h2>
+            <p class="muted">Browse upcoming advisor availability, request essay reviews, and keep track of your commitments in one streamlined view.</p>
+            <div class="pill-list" style="margin-top:16px;">
+              <span class="pill"><i class="bi bi-calendar-event"></i> Smart scheduling</span>
+              <span class="pill"><i class="bi bi-pen"></i> Essay insights</span>
+              <span class="pill"><i class="bi bi-lightbulb"></i> Personalized tips</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-art hero-art-student"></div>
+        </div>
+      </section>
+
+      <section class="grid cols-2" style="align-items:start; gap:28px;">
+        <div class="section">
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">Book advisor sessions</h3>
+                <p class="section-subtitle">Explore mentors by specialization and reserve a time that fits your schedule.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/student/slots"><i class="bi bi-calendar-range"></i> Browse slots</a>
+              </div>
+            </div>
+            <div id="advisors" class="list"></div>
+          </div>
+
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">Request essay review</h3>
+                <p class="section-subtitle">Share your draft and we’ll match you with alumni reviewers.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/student/essay-requests"><i class="bi bi-list-task"></i> View requests</a>
+              </div>
+            </div>
+            <form id="essayForm" class="stacked">
+              <div class="field"><label class="label" for="essay-title">Title</label><input id="essay-title" class="input" name="title" placeholder="e.g. Scholarship personal statement" required></div>
+              <div class="field"><label class="label" for="essay-content">Content</label><textarea id="essay-content" class="input" name="content" placeholder="Paste your essay or highlight the feedback you need" required></textarea></div>
+              <div class="field"><label class="label" for="essay-file">Attach file (filename stored only)</label><input id="essay-file" class="input" name="file" type="file"></div>
+              <button class="btn primary" type="submit"><i class="bi bi-send"></i> Submit for review</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">My sessions</h3>
+                <p class="section-subtitle">Keep an eye on upcoming meetings and completed conversations.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/student/upcoming"><i class="bi bi-clock-history"></i> See upcoming</a>
+              </div>
+            </div>
+            <div id="mySessions" class="list"></div>
+          </div>
+
+          <div class="card">
+            <div class="section-header">
+              <div>
+                <h3 class="section-title">My essays</h3>
+                <p class="section-subtitle">Track request status, ratings, and feedback all in one place.</p>
+              </div>
+              <div class="actions">
+                <a class="btn secondary" href="/student/essay-requests"><i class="bi bi-journal-bookmark"></i> Manage essays</a>
+              </div>
+            </div>
+            <div id="myEssays" class="list"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,16 @@
+{
+  "name": "university-basic",
+  "version": "1.0.0",
+  "description": "Minimal university mentorship site (Node + Express + MySQL, plain-text passwords)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dayjs": "^1.11.13",
+    "express": "^4.19.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.4"
+  }
+}

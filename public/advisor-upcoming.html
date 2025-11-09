@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Advisor Upcoming Sessions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">Upcoming Booked Sessions</h1>
+            <p class="page-subtitle">These meetings are confirmed with your students.</p>
+          </div>
+          <a class="btn secondary" href="/setup"><i class="bi bi-lightning"></i> Initialize data</a>
+        </header>
+        <div id="advisor-upcoming-feedback" class="banner info" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Starts</th>
+              <th>Ends</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="advisor-upcoming-results">
+            <tr><td colspan="4" class="muted">Loading sessions...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/advisor-flows.js"></script>
+</body>
+</html>

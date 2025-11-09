@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Essay Requests</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">Student Essay Requests</h1>
+            <p class="page-subtitle">Review, accept, and complete submissions from students you mentor.</p>
+          </div>
+        </header>
+        <div id="alumni-requests-feedback" class="banner info" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Title</th>
+              <th>Details</th>
+              <th>Status</th>
+              <th class="col-actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="alumni-requests-body">
+            <tr><td colspan="5" class="muted">Loading requests...</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <div id="alumni-requests-empty" class="empty-state" style="display:none;">
+          <p>All caught up! You don’t have any essay requests right now.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/essay-requests.js"></script>
+</body>
+</html>
+

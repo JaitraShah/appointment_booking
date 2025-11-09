@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Essay Requests</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">My Essay Requests</h1>
+            <p class="page-subtitle">Track progress for everything you’ve asked alumni to review.</p>
+          </div>
+          <a class="btn primary" href="/student/essay-requests/new"><i class="bi bi-plus-lg"></i> New request</a>
+        </header>
+        <div id="student-requests-feedback" class="banner info" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Alumni</th>
+              <th>Submitted</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="student-essay-requests-body">
+            <tr><td colspan="4" class="muted">Loading requests...</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <div id="student-essay-requests-empty" class="empty-state" style="display:none;">
+          <p>No essay requests yet. <a class="link-inline" href="/student/essay-requests/new">Submit your first one</a> to get expert feedback.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/essay-requests.js"></script>
+</body>
+</html>
+

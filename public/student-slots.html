@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Available Slots - Student</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="page-shell">
+  <main class="page-main container">
+    <section class="page-section">
+      <div class="card page-card">
+        <header class="page-header">
+          <div>
+            <h1 class="page-title">Browse Advisor Slots</h1>
+            <p class="page-subtitle">Filter by advisor or date and book immediately.</p>
+          </div>
+          <a class="btn secondary" href="/student/upcoming"><i class="bi bi-calendar-event"></i> View my upcoming sessions</a>
+        </header>
+        <form id="slot-filter" class="grid cols-3">
+          <div class="field"><label class="label">Advisor ID</label><input class="input" type="number" name="advisor_id" min="1" placeholder="Any"></div>
+          <div class="field"><label class="label">Date</label><input class="input" type="date" name="slot_date"></div>
+          <div class="field field-button"><button class="btn primary full" type="submit"><i class="bi bi-funnel"></i> Apply filters</button></div>
+        </form>
+        <div id="slot-feedback" class="banner info" style="display:none;"></div>
+        <div id="slot-errors" class="form-error show" style="display:none;"></div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Advisor</th>
+                <th>Starts</th>
+                <th>Ends</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="slot-results">
+              <tr><td colspan="4" class="muted">Loading slots...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="footer-links">
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact">Contact Us</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+  </footer>
+  <script src="/js/student-flows.js"></script>
+</body>
+</html>
